@@ -1,0 +1,118 @@
+html {
+  /* Baggrundsfarve */
+  --color-bg: #fffaf7;
+
+  /* Sektions farve */
+  --color-section1: #ffd7d6;
+  --color-section2: #ffe0d2;
+  --color-section-border: #5c534e;
+
+  /* CTA farve */
+  --color-cta: #688c89;
+
+  /* Tekst farver */
+  --color-text: #5c534e;
+  --color-text-inverted: #fffaf7;
+
+  /* Font family og størrelser */
+  h1 {
+    font-family: "Cormorant Bold";
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--color-text);
+  }
+  h2,
+  legend {
+    font-family: "Cormorant SemiBold";
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: var(--color-text);
+  }
+  h3,
+  summary {
+    font-family: "WorkSans Regular";
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: var(--color-text);
+  }
+  p,
+  label {
+    font-family: "WorkSans Regular";
+    font-size: 1rem;
+    font-weight: 400;
+    color: var(--color-text);
+    line-height: 2em;
+  }
+  span {
+    font-family: "WorkSans Regular";
+    font-size: 1rem;
+    font-weight: 400;
+    color: var(--color-text);
+  }
+  nav li a {
+    font-family: "Cormorant Regular";
+    font-size: 1.3rem;
+    font-weight: 400;
+    color: var(--color-text);
+    text-decoration: none;
+    list-style: none;
+    padding: 0.5em;
+  }
+  button {
+    font-family: "Cormorant Regular";
+    font-weight: 400;
+    font-size: 1.2rem;
+    background-color: var(--color-cta);
+    color: var(--color-text-inverted);
+    border-radius: 3px;
+    padding: 0.5rem 1rem 0.5rem 1rem;
+    border: none;
+  }
+  li {
+    text-decoration: none;
+    list-style-type: none;
+    padding-bottom: 0.5rem;
+    font-family: "WorkSans Regular";
+    font-size: 1rem;
+    font-weight: 400;
+    color: var(--color-text);
+  }
+  #cta_btn,
+  .cta_btn {
+    text-decoration: none;
+    font-family: "Cormorant Regular";
+    font-weight: 400;
+    font-size: 1.2rem;
+    background-color: var(--color-cta);
+    color: var(--color-text-inverted);
+    border-radius: 3px;
+    padding: 0.5rem 1rem 0.5rem 1rem;
+    border: none;
+    display: flex;
+    justify-self: center;
+  }
+  .text-button {
+    background: none;
+    border: none;
+    color: var(--color-text);
+    font-family: "WorkSans Regular";
+    font-size: 1rem;
+    cursor: pointer;
+    margin-left: 300px;
+  }
+
+  /* Genrelt */
+  section {
+    border-radius: 3px;
+  }
+  header {
+    border-bottom: 2px solid var(--color-section-border);
+  }
+  footer {
+    border-top: 2px solid var(--color-section-border);
+  }
+  body {
+    margin: 2.5em;
+    background-color: var(--color-bg);
+  }
+}
